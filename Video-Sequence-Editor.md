@@ -7,3 +7,16 @@ An imported video may have a different frame rate thane the frame rate in Blende
 
 
 It's impossible to import strips of varying frame rates. All videos must be converted to the same frame rate before importing them to Blender. Blender, ffmpeg, avidemux can be used for that task
+
+
+`ALT` + `A` <br>
+Play animation
+
+`CTRL` + `MMB` <br>
+Continuous zoom
+
+`K` <br>
+Soft cut
+
+`SHIFT` + `K` <br>
+Hard cut
