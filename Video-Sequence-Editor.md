@@ -4,3 +4,6 @@ An imported video may have a different frame rate thane the frame rate in Blende
 * Check the frame rate of the imported video. For Windows: `RMB` -> Properties -> Details
 * Set the Blender fram rate to the video's one: **Properties** area -> **Render** tab
 * Set sync mode to AV-sync to syncronize video and audio strips: **Timeline** area -> Header -> set **Sync Mode** to **AV-sync**
+
+
+It's impossible to import strips of varying frame rates. All videos must be converted to the same frame rate before importing them to Blender. Blender, ffmpeg, avidemux can be used for that task
