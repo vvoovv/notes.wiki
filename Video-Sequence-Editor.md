@@ -20,3 +20,11 @@ Soft cut
 
 `SHIFT` + `K` <br>
 Hard cut
+
+
+#### For Timeline area
+`S` <br>
+Set the start frame to the current cursor position
+
+`E` <br>
+Set the end frame to the current cursor position
