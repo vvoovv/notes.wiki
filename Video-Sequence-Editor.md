@@ -27,6 +27,9 @@ Interactively define frame range for a preview
 `ALT` + `P` <br>
 Clear the frame range for the preview set with `P`
 
+`I` <br>
+Insert a key frame for a property from the **Properties** panel. The cursor must be atop the property in question.
+
 #### For Timeline area
 `S` <br>
 Set the start frame to the current cursor position
