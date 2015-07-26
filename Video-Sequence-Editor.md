@@ -21,6 +21,11 @@ Soft cut
 `SHIFT` + `K` <br>
 Hard cut
 
+`P` <br>
+Interactively define frame range for a preview
+
+`ALT` + `P` <br>
+Clear the frame range for the preview set with `P`
 
 #### For Timeline area
 `S` <br>
