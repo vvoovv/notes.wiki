@@ -8,6 +8,14 @@
 
 * [SL Kindergarden Tutorial](http://www.carlos-mazon.com/blog/sl-kindergard-tutorial/), also [Kindergarden Aerial View](http://blenderartists.org/forum/showthread.php?299178-Kindergarden-Aerial-View)
 
+* Random material and texture distribution:<br>
+-[What is the easiest way to have a material randomize the Image textures it uses](http://blender.stackexchange.com/questions/15076/what-is-the-easiest-way-to-have-a-material-randomize-the-image-textures-it-uses/)<br>
+-[Distribute Textures randomly](https://agenzasbrothers.com/en/blender-tip-26-distribute-textures-randomly/)
+
+
+### Cycles
+* [Reusing Cycles Materials the Smart Way](http://www.andreucabre.com/2011/10/reusing-cycles-materials-smart-way.html)
+
 
 ### Cartoon/comic modelling and shading
 
