@@ -19,6 +19,8 @@
 
 ### Cartoon/comic modelling and shading
 
+* [Understanding Cycles Toon Shaders](http://www.aversionofreality.com/blog/2014/3/15/project-maiko-understanding-cycles-toon-shaders)
+
 * [Trying to render in black and white, 3 panel newspaper comic style](http://blenderartists.org/forum/showthread.php?338997-Trying-to-render-in-black-and-white-3-panel-newspaper-comic-style)
 
 * [Crash Course: Cel Shading in Video Games](http://www.gatheryourparty.com/2013/05/30/crash-course-cel-shading-in-video-games/)
