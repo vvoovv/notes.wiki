@@ -16,6 +16,10 @@
 ### Cycles
 * [Reusing Cycles Materials the Smart Way](http://www.andreucabre.com/2011/10/reusing-cycles-materials-smart-way.html)
 
+### Procedural materials with Cycles
+* [Yet Another Thread about Cycles Materials](http://www.blenderartists.org/forum/showthread.php?278285-Yet-Another-Thread-about-Cycles-Materials)
+* [Blender Cycles Tutorial : Stone & Marble, How To Make Any Texture](http://www.cgmasters.net/free-tutorials/blender-cycles-tutorial-stonemarble-how-to-make-any-texture/)
+
 
 ### Cartoon/comic modelling and shading
 
@@ -44,6 +48,3 @@
 * [Make Human to Anime in Blender](https://www.youtube.com/watch?v=MGs6Zv1pl9o)
 
 * [How To Make A Character Look Like Anime in Blender 2.74](https://www.youtube.com/watch?v=fkJ8liYm9Z4)
-
-### Procedural materials
-* [Yet Another Thread about Cycles Materials](http://www.blenderartists.org/forum/showthread.php?278285-Yet-Another-Thread-about-Cycles-Materials)
