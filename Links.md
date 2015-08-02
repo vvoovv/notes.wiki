@@ -44,3 +44,6 @@
 * [Make Human to Anime in Blender](https://www.youtube.com/watch?v=MGs6Zv1pl9o)
 
 * [How To Make A Character Look Like Anime in Blender 2.74](https://www.youtube.com/watch?v=fkJ8liYm9Z4)
+
+### Procedural materials
+* [Yet Another Thread about Cycles Materials](http://www.blenderartists.org/forum/showthread.php?278285-Yet-Another-Thread-about-Cycles-Materials)
