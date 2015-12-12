@@ -1,3 +1,6 @@
+### Links
+* [Гид по монтажу в Blender](http://multlabs.com/blog/item/14-gid-po-montazhu-v-blender.html)
+
 ### Preparation
 An imported video may have a different frame rate thane the frame rate in Blender.This results in different lenght of video and audio strips.
 
