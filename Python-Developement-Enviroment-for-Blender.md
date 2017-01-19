@@ -4,12 +4,12 @@
  
 * Install PyDev with the Eclipse update site following the instructions at [pydev.org](http://pydev.org/manual_101_install.html)
  
-* Configure PyDev:
-Window -> Preferences -> PyDev -> Interpreter Python
+* Configure PyDev:<br>
+Window -> Preferences -> PyDev -> Interpreter Python<br>
 Add a Python Interpreter here
  
-* Configure PyDev:
-Window -> Customize Perspective -> Command Groups Availability
+* Configure PyDev:<br>
+Window -> Customize Perspective -> Command Groups Availability<br>
 Check PyDev Debug
  
 * Download zip archive from [airplanes3d.net](http://www.airplanes3d.net/downloads/pydev/pydev-blender.zip) or from the [mirror](https://raw.githubusercontent.com/wiki/vvoovv/notes/assets/pydev-blender.zip) and unzip it.
