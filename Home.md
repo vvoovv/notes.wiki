@@ -1,1 +1,1 @@
-Welcome to the blender-notes wiki!
+Welcome to the notes wiki!
