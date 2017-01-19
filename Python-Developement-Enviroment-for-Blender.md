@@ -35,4 +35,4 @@ Press _Force restore internal info_ after any change of the _doc\python_api\pypr
  
 * Place _Run.py_ in the Text Editor of the current Blender file
  
-* Press Run Script in the Text Editor with open Run.py file to start debugging
+* Press Run Script in the Text Editor with open _Run.py_ file to start debugging
