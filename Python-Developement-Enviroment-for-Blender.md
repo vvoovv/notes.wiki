@@ -18,11 +18,11 @@ Insert the full path to the blender executable in the following line of the file
 `blender -b -P python_api/pypredef_gen.py`
 	
 * Execute _refresh_python_api.bat_. Also execute it after installation of a new version of Blender.
-This Windows batch file calls the pypredef_gen.py script from _doc\python_api_ directory. The result of the _pypredef_gen.py_ script — the *.pypredef files for the corresponding Python API — are placed in the _doc\python_api\pypredef_ directory. This directory should be referenced in the PyDev project configuration as the external library as described below.
+This Windows batch file calls the pypredef_gen.py script from _doc/python_api_ directory. The result of the _pypredef_gen.py_ script — the *.pypredef files for the corresponding Python API — are placed in the _doc/python_api/pypredef_ directory. This directory should be referenced in the PyDev project configuration as the external library as described below.
  
 * Select the PyDev project, Project -> Properties -> PyDev PYTHONPATH -> External Libraries -> Add source folder
-Add _doc\python_api\pypredef_ directory
-Press _Force restore internal info_ after any change of the _doc\python_api\pypredef_ directory
+Add _doc/python_api/pypredef_ directory
+Press _Force restore internal info_ after any change of the _doc/python_api\pypredef_ directory
  
 * Download [Run.py](https://gist.githubusercontent.com/vvoovv/55b87a01ccdde6774da5/raw/b7b463c9d2c0187631feb5caeb9d7c37cdb42b95/Run.py) and adjust it in accordance with your settings
  
