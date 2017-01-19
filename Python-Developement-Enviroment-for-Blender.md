@@ -25,8 +25,12 @@ Add _doc/python_api/pypredef_ directory
 Press _Force restore internal info_ after any change of the _doc/python_api\pypredef_ directory
  
 * Download [Run.py](https://gist.githubusercontent.com/vvoovv/55b87a01ccdde6774da5/raw/b7b463c9d2c0187631feb5caeb9d7c37cdb42b95/Run.py) and adjust it in accordance with your settings
- 
- 
+
+* It is highly recommended to add _Git_ perspective in Eclipse:<br>
+Window -> Open Perspective -> Other...<br>
+Select _Git_ in the list
+
+
 # Debugging
  
 * Start the pydev server in the Eclipse
