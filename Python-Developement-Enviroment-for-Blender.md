@@ -13,9 +13,9 @@ Window -> Customize Perspective -> Command Groups Availability
 Check PyDev Debug
  
 * Download zip archive from [airplanes3d.net](http://www.airplanes3d.net/downloads/pydev/pydev-blender.zip) and unzip it.
-Insert the full path to the blender executable in the following line of the file _doc/refresh_python_api.bat_
+Insert the full path to the blender executable in the following line of the file _doc/refresh_python_api.bat_:
  
-	blender -b -P python_api/pypredef_gen.py
+`blender -b -P python_api/pypredef_gen.py`
 	
 * Execute refresh_python_api.bat. Also execute it after installation of a new version of Blender.
 This Windows batch file calls the pypredef_gen.py script from doc\python_api directory. The result of the pypredef_gen.py script — the *.pypredef files for the corresponding Python API — are placed in the doc\python_api\pypredef directory. This directory should be referenced in the PyDev project configuration as the external library.
