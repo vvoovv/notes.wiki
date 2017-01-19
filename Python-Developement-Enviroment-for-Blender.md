@@ -13,7 +13,7 @@ Window -> Customize Perspective -> Command Groups Availability
 Check PyDev Debug
  
 * Download zip archive from [airplanes3d.net](http://www.airplanes3d.net/downloads/pydev/pydev-blender.zip) and unzip it.
-Insert the full path to the blender executable in the line of the file refresh_python_api.bat
+Insert the full path to the blender executable in the following line of the file _doc/refresh_python_api.bat_
  
 	blender -b -P python_api/pypredef_gen.py
 	
