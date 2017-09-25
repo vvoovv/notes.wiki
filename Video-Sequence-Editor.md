@@ -1,4 +1,5 @@
 ### Links
+* [Blender Beginners Tutorial: Basic Video Editing Using The Video Editor](https://www.youtube.com/watch?v=0Pe_u8zd2e0)
 * [Гид по монтажу в Blender](http://multlabs.ru/blog/item/14-gid-po-montazhu-v-blender/14-gid-po-montazhu-v-blender.html)
 
 ### Preparation
