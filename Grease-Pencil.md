@@ -1,0 +1,1 @@
+`D` + `LMB`: draw a stroke
