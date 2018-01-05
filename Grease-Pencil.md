@@ -6,4 +6,5 @@
 `D` + `E`: pie menu for sculpting tools<br>
 `F`: scult brush size<br>
 `Shift` + `F`: sculpt brush strength<br>
-`E` + `LMB`: perform sculpting
+`E` + `LMB`: perform sculpting<br>
+`↑`, `↓`: move between keyframes
