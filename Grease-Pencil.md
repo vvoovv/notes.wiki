@@ -7,4 +7,5 @@
 `F`: scult brush size<br>
 `Shift` + `F`: sculpt brush strength<br>
 `E` + `LMB`: perform sculpting<br>
-`↑`, `↓`: move between keyframes
+`↑`, `↓`: move between keyframes<br>
+`→`, `←`: increase or decrease the current frame number by one
