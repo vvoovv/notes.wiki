@@ -8,4 +8,5 @@
 `Shift` + `F`: sculpt brush strength<br>
 `E` + `LMB`: perform sculpting<br>
 `↑`, `↓`: move between keyframes<br>
-`→`, `←`: increase or decrease the current frame number by one
+`→`, `←`: increase or decrease the current frame number by one<br>
+`Ctrl` + `Shift` + `E`: automaticaly create an in-between frame by interpolating the neighboring frames
