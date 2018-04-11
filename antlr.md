@@ -16,4 +16,7 @@ java -classpath C:\software\antlr\antlr-4.7.1-complete.jar;%CD% org.antlr.v4.gui
 "C:\Program Files\Java\jdk-10\bin\javac.exe" -classpath C:\software\antlr\antlr-4.7.1-complete.jar %*
 
 
+## Chat tutorial by Federico Tomassetti
+The tutorial can be found at [tomassetti.me](https://tomassetti.me/antlr-mega-tutorial/). The source code can be found at the companion github [repository](https://github.com/unosviluppatore/antlr-mega-tutorial).
+
 
