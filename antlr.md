@@ -1,4 +1,19 @@
-### Installation
+## Installation
 * Install [Java Development Kit (JDK)](https://java.com/en/download/faq/develop.xml)
 * Download the latest complete ANTLR 4.7.1 Java binaries [jar](http://www.antlr.org/download/antlr-4.7.1-complete.jar).
 * Download ANTLR Python 3 runtime from [pypi.python.org](https://pypi.python.org/pypi/antlr4-python3-runtime/)
+
+### bat files
+Place the following bat files in the same directory where _antlr-4.7.1-complete.jar_ is located.
+
+**antlr4.bat**<br>
+java -classpath C:\software\antlr\antlr-4.7.1-complete.jar org.antlr.v4.Tool %*
+
+**grun.bat**<br>
+java -classpath C:\software\antlr\antlr-4.7.1-complete.jar;%CD% org.antlr.v4.gui.TestRig %*
+
+**javac.bat**<br>
+"C:\Program Files\Java\jdk-10\bin\javac.exe" -classpath C:\software\antlr\antlr-4.7.1-complete.jar %*
+
+
+
