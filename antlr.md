@@ -19,4 +19,5 @@ java -classpath C:\software\antlr\antlr-4.7.1-complete.jar;%CD% org.antlr.v4.gui
 ## Chat tutorial by Federico Tomassetti
 The tutorial can be found at [tomassetti.me](https://tomassetti.me/antlr-mega-tutorial/). The source code can be found at the companion github [repository](https://github.com/unosviluppatore/antlr-mega-tutorial).
 
-
+* `cd` to the directory where _Chat.g4_ is located
+* `C:\software\antlr\antlr4 Chat.g4`
