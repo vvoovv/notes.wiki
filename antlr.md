@@ -21,3 +21,4 @@ The tutorial can be found at [tomassetti.me](https://tomassetti.me/antlr-mega-tu
 
 * `cd` to the directory where _Chat.g4_ is located
 * `C:\software\antlr\antlr4 Chat.g4`
+* `C:\software\antlr\javac Chat*.java`
