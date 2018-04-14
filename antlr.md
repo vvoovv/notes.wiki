@@ -19,7 +19,7 @@ java -classpath C:\software\antlr\antlr-4.7.1-complete.jar;%CD% org.antlr.v4.gui
 ## Chat tutorial by Federico Tomassetti
 The tutorial can be found at [tomassetti.me](https://tomassetti.me/antlr-mega-tutorial/). The source code can be found at the companion github [repository](https://github.com/unosviluppatore/antlr-mega-tutorial).
 
-* `cd` to the directory where _Chat.g4_ is located
+* `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr_)
 * `C:\software\antlr\antlr4 Chat.g4`
 * `C:\software\antlr\javac Chat*.java`
 
@@ -28,5 +28,8 @@ Test the result. _grun_ is the testing tool, _Chat_ is the name of the grammar, 
 * Start entering input strings, e.g. `john SAYS: hello @michael this will not work`
 * Press `Ctrl Z` to parse the input
 
-To get the tokens recognized by the parser, execute:
+To get the recognized tokens, execute:
 * `C:\software\antlr\grun Chat chat -tokens`
+
+To get graphical representation of the the recognized tokens, execute:
+* `C:\software\antlr\grun Chat chat -gui`
