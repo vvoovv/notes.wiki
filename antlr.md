@@ -22,3 +22,11 @@ The tutorial can be found at [tomassetti.me](https://tomassetti.me/antlr-mega-tu
 * `cd` to the directory where _Chat.g4_ is located
 * `C:\software\antlr\antlr4 Chat.g4`
 * `C:\software\antlr\javac Chat*.java`
+
+Test the result. _grun_ is the testing tool, _Chat_ is the name of the grammar, _chat_ is the rule that we want to parse
+* `C:\software\antlr\grun Chat chat`
+* Start entering input strings, e.g. `john SAYS: hello @michael this will not work`
+* Press `Ctrl Z` to parse the input
+
+To get the tokens recognized by the parser, execute:
+* `C:\software\antlr\grun Chat chat -tokens`
