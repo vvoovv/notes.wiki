@@ -20,7 +20,7 @@ java -classpath C:\software\antlr\antlr-4.7.1-complete.jar;%CD% org.antlr.v4.gui
 ## Chat tutorial by Federico Tomassetti
 The tutorial can be found at [tomassetti.me](https://tomassetti.me/antlr-mega-tutorial/). The source code can be found at the companion github [repository](https://github.com/unosviluppatore/antlr-mega-tutorial).
 
-* `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr_)
+* `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr\tutorial_)
 * `C:\software\antlr\antlr4 Chat.g4`
 * `C:\software\antlr\javac Chat*.java`
 
@@ -38,3 +38,6 @@ To get graphical representation of the the recognized tokens, execute:
 ### Javascript example
 Install Javascript runtime in the directory where _Chat.g4_ is located:
 `C:\software\node\npm install antlr4`
+
+* `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr\tutorial_)
+* `C:\software\antlr\antlr4 -Dlanguage=JavaScript Chat.g4`
