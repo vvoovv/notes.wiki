@@ -34,3 +34,7 @@ To get the recognized tokens, execute:
 
 To get graphical representation of the the recognized tokens, execute:
 * `C:\software\antlr\grun Chat chat -gui`
+
+### Javascript example
+Install Javascript runtime in the directory where _Chat.g4_ is located:
+`C:\software\node\npm install antlr4`
