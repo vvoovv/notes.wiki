@@ -41,3 +41,8 @@ Install Javascript runtime in the directory where _Chat.g4_ is located:<br>
 
 * `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr\tutorial_)
 * `C:\software\antlr\antlr4 -Dlanguage=JavaScript Chat.g4`
+
+Using nodejs webserver:
+* `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr\tutorial_)
+* `C:\software\node\node.exe antlr.js`
+* Open http://localhost:1337 in a webbrowser
