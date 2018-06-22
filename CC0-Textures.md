@@ -1,1 +1,1 @@
-* [CC0 Textures](https://cc0textures.com) by StruffelProdStruffelProductions
+* [CC0 Textures](https://cc0textures.com) by StruffelProductions
