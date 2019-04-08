@@ -47,6 +47,6 @@ Using nodejs webserver:
 * `C:\software\node\node.exe antlr.js`
 * Open http://localhost:1337 in a webbrowser
 
-### Javascript example
+### Python example
 * `cd` to the directory where _Chat.g4_ is located (_C:\software\antlr\tutorial_)
 * `C:\software\antlr\antlr4 -Dlanguage=Python3 Chat.g4`
