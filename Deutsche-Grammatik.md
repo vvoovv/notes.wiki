@@ -1,2 +1,2 @@
 ## Konditionalsätze
-see [see](https://www.germanveryeasy.com/conditional-clauses)
+see [hier](https://www.germanveryeasy.com/conditional-clauses)
