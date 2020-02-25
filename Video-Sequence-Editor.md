@@ -1,6 +1,7 @@
 ### Links
-* [Blender Beginners Tutorial: Basic Video Editing Using The Video Editor](https://www.youtube.com/watch?v=0Pe_u8zd2e0)
-* [Гид по монтажу в Blender](http://multlabs.ru/blog/item/14-gid-po-montazhu-v-blender/14-gid-po-montazhu-v-blender.html)
+* [Blender Video Editing 2.8X series](https://www.youtube.com/playlist?list=PLjyuVPBuorqJb1AwUu-wh61cLWMBVWS3N) by Mikeycal Meyers
+* [Beginner Video Editing Tutorial Using Blender 2.8](https://www.youtube.com/watch?v=bvr54FtfYl4) by Thilakanathan Studios
+* [Blender as a Video Editor](https://www.youtube.com/playlist?list=PLxdnSsBqCrrG9vYaQMDE0A16c4M52b7vJ) by Christopher Lum
 
 ### Preparation
 An imported video may have a different frame rate thane the frame rate in Blender.This results in different lenght of video and audio strips.
