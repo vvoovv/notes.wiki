@@ -4,6 +4,15 @@
 * [Blender as a Video Editor](https://www.youtube.com/playlist?list=PLxdnSsBqCrrG9vYaQMDE0A16c4M52b7vJ) by Christopher Lum
 * [Blender Frenzy](https://www.youtube.com/channel/UC51VdYf0JdsZc6GlTWyzrBg/videos) channel
 
+### Setting up the environment
+* File -> New -> Video Editing
+Settings in the _Output Properties_ of the _Properties_ editor type:
+* File Format: FFmpeg video
+* Container (in _Encoding_): MPEG-4
+* Output Quality: Perceptually lossless
+* Audio Codec: MP3
+
+
 ### Preparation
 An imported video may have a different frame rate thane the frame rate in Blender.This results in different lenght of video and audio strips.
 
