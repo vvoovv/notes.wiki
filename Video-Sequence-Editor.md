@@ -27,8 +27,14 @@ To preview low resolution video (also called proxy) for faster and smoother edit
 
 ### Editing
 To set a marker:
-* Set the cursor on a desired frame
+* Set the cursor to a desired frame
 * Press the `M` key or _Marker_ -> _Add Marker_
+
+To split a strip:
+* Select the strip
+* Set the cursor to a desired frame
+* To set the cursor to the next or previous marker: _Marker_ -> _Jump to Next Marker_ or _Jump to Previous Marker_
+* Press the `K` key
 
 
 ### Preparation
