@@ -6,11 +6,24 @@
 
 ### Setting up the environment
 * File -> New -> Video Editing
+
 Settings in the _Output Properties_ of the _Properties_ editor type:
 * File Format: FFmpeg video
 * Container (in _Encoding_): MPEG-4
 * Output Quality: Perceptually lossless
 * Audio Codec: MP3
+
+To display wave form for a sound strip:
+* Select the sound strip. Check _Display Waveform_ on the right side bar
+
+To preview low resolution video (also called proxy) for faster and smoother editing:
+* Select the video strip
+* Select _Proxy and Cache_ on the right side bar
+* Check _Strip Proxy & Timecode_
+* Check the option _25%_
+* Press the button _Rebuild Proxy and Timecode Indices_
+* Activate the right side bar on the preview window by pressing the `N` key
+* Set _Proxy Render Size_ to _Proxy size 25%_ 
 
 
 ### Preparation
