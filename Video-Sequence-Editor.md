@@ -23,7 +23,12 @@ To preview low resolution video (also called proxy) for faster and smoother edit
 * Check the option _25%_
 * Press the button _Rebuild Proxy and Timecode Indices_
 * Activate the right side bar on the preview window by pressing the `N` key
-* Set _Proxy Render Size_ to _Proxy size 25%_ 
+* Set _Proxy Render Size_ to _Proxy size 25%_
+
+### Editing
+To set a marker:
+* Set the cursor on a desired frame
+* Press the `M` key or _Marker_ -> _Add Marker_
 
 
 ### Preparation
