@@ -3,6 +3,7 @@
 * [Beginner Video Editing Tutorial Using Blender 2.8](https://www.youtube.com/watch?v=bvr54FtfYl4) by Thilakanathan Studios
 * [Blender as a Video Editor](https://www.youtube.com/playlist?list=PLxdnSsBqCrrG9vYaQMDE0A16c4M52b7vJ) by Christopher Lum
 * [Blender Frenzy](https://www.youtube.com/channel/UC51VdYf0JdsZc6GlTWyzrBg/videos) channel
+* [Blender 2.8 Video Editing](https://www.youtube.com/playlist?list=PLlXsqAWo0V6IiiThMKxaezET2sdO7grjQ) by [Waylight Creations](https://www.youtube.com/channel/UC38CQXaEkI4k_sQCIZOJJ0Q)
 
 ### Setting up the environment
 * File -> New -> Video Editing
