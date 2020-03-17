@@ -12,7 +12,7 @@ Settings in the _Output Properties_ of the _Properties_ editor type:
 * File Format: FFmpeg video
 * Container (in _Encoding_): MPEG-4
 * Output Quality: Perceptually lossless
-* Audio Codec: MP3
+* Audio Codec: AAC
 
 To display wave form for a sound strip:
 * Select the sound strip. Check _Display Waveform_ on the right side bar
