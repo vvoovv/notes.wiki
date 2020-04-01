@@ -37,6 +37,9 @@ To split a strip:
 * To set the cursor to the next or previous marker: _Marker_ -> _Jump to Next Marker_ or _Jump to Previous Marker_
 * Press the `K` key
 
+### Useful shortcuts
+* `PgUp` or `PgDn` move the cursor to the end or to the beginning of the active strip
+
 
 ### Preparation
 An imported video may have a different frame rate thane the frame rate in Blender.This results in different lenght of video and audio strips.
