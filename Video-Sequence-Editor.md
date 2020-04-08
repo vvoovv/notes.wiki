@@ -37,6 +37,11 @@ To split a strip:
 * To set the cursor to the next or previous marker: _Marker_ -> _Jump to Next Marker_ or _Jump to Previous Marker_
 * Press the `K` key
 
+### Transition between strips
+* Select the preceding strip (it must be selected first!)
+* Select the following strip
+* _Add_ -> _Transition_ -> _Cross_
+
 ### Useful shortcuts
 * `PgUp` or `PgDn` move the cursor to the end or to the beginning of the active strip
 
