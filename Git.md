@@ -1,6 +1,6 @@
 Create a zip archive for the given commit:
 
-`git archive --format=zip --prefix=blender-osm/ HEAD > ../blender-osm.zip`
+`git archive --format=zip --prefix=blosm/ HEAD > ../blosm.zip`
 
 Fetch and merge submodules:
 
