@@ -90,8 +90,10 @@ for index, point in enumerate(points):
 # Properties of an individual point:
 # pressure 
 # vertex color
+# strength (i.e. opacity)
 gpStroke.points[0].pressure = 10
 gpStroke.points[-1].vertex_color = (0., 1., 0., 1.)
+gpStroke.points[1].strength = 0.5
 
 
 #
