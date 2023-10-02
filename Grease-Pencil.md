@@ -55,6 +55,11 @@ gpLayer = gp.layers.new("Main Layer")
 gpFrame = gpLayer.frames.new(bpy.context.scene.frame_current)
 
 #
+# Clear the frame from strokes
+#
+# gpFrame.clear()
+
+#
 # Create a stroke
 #
 gpStroke = gpFrame.strokes.new()
