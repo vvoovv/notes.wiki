@@ -57,7 +57,7 @@ gpFrame = gpLayer.frames.new(bpy.context.scene.frame_current)
 #
 # Clear the frame from strokes
 #
-# gpFrame.clear()
+#gpFrame.clear()
 
 #
 # Create a stroke
@@ -105,5 +105,10 @@ gpo.data.materials.append(material)
 material.grease_pencil.show_fill = False
 #material.grease_pencil.fill_color = (1.0, 0.0, 1.0, 1.0)
 material.grease_pencil.color = (0.0, 0.0, 0.0, 1.0)
+
+#
+# Add Noise modifier to the grease pencil object
+#
+m = gpo.grease_pencil_modifiers.new("Noise", type="GP_NOISE")
 ```
 
